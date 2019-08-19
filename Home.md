@@ -1,1 +1,1 @@
-Welcome to the AzureFunctionOrTools wiki!
+Welcome to the AzureFunctionOrTools wiki!!
